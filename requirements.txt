@@ -1,0 +1,6 @@
+numpy==2.5.4
+pandas==3.0.6
+plotly==7.1.0
+exchange-calendars==4.13.2
+requests==2.34.2
+pyarrow==26.0.0

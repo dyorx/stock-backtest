@@ -1,0 +1,40 @@
+check,status,details
+Top 1 2021: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 1 2022: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 1 2023: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 1 2024: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 1 2025: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 1 2026: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000001
+Top 3 2021: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 3 2022: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 3 2023: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 3 2024: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 3 2025: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 3 2026: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000001
+Top 5 2021: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 5 2022: transaction sums vs Decimal price-ratio method,PASS,Difference $-0.0000000000
+Top 5 2023: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 5 2024: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 5 2025: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+Top 5 2026: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+SPY 2021: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+SPY 2022: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+SPY 2023: transaction sums vs Decimal price-ratio method,PASS,Difference $0.0000000000
+SPY 2024: transaction sums vs Decimal price-ratio method,PASS,Difference $-0.0000000000
+SPY 2025: transaction sums vs Decimal price-ratio method,PASS,Difference $-0.0000000000
+SPY 2026: transaction sums vs Decimal price-ratio method,PASS,Difference $-0.0000000000
+Selected stock membership in historical January snapshots,PASS,All selected names occur in the dated primary universe. Official verification is partial.
+Complete eligible ranking universe,UNVERIFIED,47 eligible year-stock records lack required ranking prices. Results remain conditional.
+No future ranking observations,PASS,Ranking end precedes every January purchase.
+Trading sessions and selected daily coverage,PASS,"NYSE calendar checks exact entry, exit and every daily selected-stock valuation; no forward fill."
+Dividends excluded,PASS,"OHLC closes, entry opens and sourced cash-acquisition consideration are used. Adjclose is loaded for audit, never used for returns. No dividend cash flows. Verified all-cash merger consideration is retained as zero-interest cash."
+Corporate-action treatment across universe,UNVERIFIED,Ordinary splits use adjusted-share basis. Non-integer split/spinoff records are flagged; full security distribution audit unavailable.
+Delisted stocks not silently omitted,PASS,Every universe member appears in ranking or the explicit missing-record table. Completeness is not claimed.
+Equal allocations sum to 100%,PASS,Fractional adjusted-basis shares; allocation checked for every portfolio-year.
+Returns reconcile with buy and sell prices,PASS,Direct price ratios reconcile to share proceeds.
+Ordinary split share-basis reconciliation,PASS,Reconstructed actual entry and exit shares times their prices equal adjusted-basis allocations and proceeds. Full-universe corporate actions remain unverified.
+SPY annual execution convention,PASS,Same January open and December close (latest completed close for YTD); year-end gap is zero-interest cash. Continuous hold is separate sensitivity.
+Membership comparison,PARTIAL,"Public historical sources differ for 2021–2023. Sources share ancestry; selected leaders are compared, gaps retained."
+Independent Nasdaq execution-price comparison,PARTIAL,"119 matched prices, 1 disagreements, 3 unavailable stock-years."
+Underlying raw source traceability,PASS,"Local source manifest includes URLs, versions, retrieval times and hashes. Second-source checks in outputs/price_cross_checks.csv."
+Downloaded source-file hashes,PASS,577 local source files rehashed against the manifest.

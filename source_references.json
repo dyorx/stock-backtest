@@ -1,0 +1,57 @@
+[
+  {
+    "title": "S&P DJI: Tesla addition",
+    "url": "https://press.spglobal.com/2020-11-30-S-P-Dow-Jones-Indices-Announces-Implementation-of-Teslas-Addition-to-S-P-500",
+    "fact": "TSLA effective December 21, 2020"
+  },
+  {
+    "title": "S&P DJI: Etsy addition",
+    "url": "https://press.spglobal.com/2020-09-04-Etsy-Teradyne-and-Catalent-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+    "fact": "ETSY effective September 21, 2020"
+  },
+  {
+    "title": "S&P DJI: Moderna addition",
+    "url": "https://press.spglobal.com/2021-07-15-Moderna-Set-to-Join-S-P-500",
+    "fact": "MRNA effective July 21, 2021"
+  },
+  {
+    "title": "S&P DJI: Signature Bank addition",
+    "url": "https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20211203-1445690/1445690_5shuffle64pr.pdf",
+    "fact": "SBNY effective December 20, 2021; historical prices still missing"
+  },
+  {
+    "title": "S&P DJI: Uber and Builders FirstSource additions",
+    "url": "https://press.spglobal.com/2023-12-01-Uber-Technologies%2C-Jabil-and-Builders-FirstSource-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+    "fact": "UBER and BLDR effective December 18, 2023"
+  },
+  {
+    "title": "S&P DJI: Palantir addition",
+    "url": "https://press.spglobal.com/2024-09-06-Palantir-Technologies%2C-Dell-Technologies%2C-and-Erie-Indemnity-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+    "fact": "PLTR effective September 23, 2024"
+  },
+  {
+    "title": "S&P DJI: Vistra addition",
+    "url": "https://press.spglobal.com/2024-05-03-Vistra-Set-to-Join-S-P-500-Aaon-to-Join-S-P-MidCap-400-Marathon-Digital-Holdings-to-Join-S-P-SmallCap-600",
+    "fact": "VST effective May 8, 2024"
+  },
+  {
+    "title": "ConocoPhillips: Marathon Oil acquisition",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-completes-acquisition-of-marathon-oil-corporation/",
+    "fact": "MRO acquired November 22, 2024; backtest holds it only in 2022"
+  },
+  {
+    "title": "Chevron: Hess acquisition",
+    "url": "https://www.chevron.com/newsroom/2025/q3/chevron-completes-acquisition-of-hess-corporation",
+    "fact": "HES acquired July 18, 2025; backtest holds it only in 2023"
+  },
+  {
+    "title": "Yahoo historical-price adjustment definitions",
+    "url": "https://in.help.yahoo.com/kb/finance/adjusted-close-sln28256.html",
+    "fact": "Adjusted Close includes dividends and is excluded from this analysis"
+  },
+  {
+    "title": "WBD cash acquisition completion, October 6, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/2041610/000110465926113913/tm2626659d7_ex99-1.htm",
+    "fact": "Cash merger consideration per share. Treat as a zero-interest cash receivable from the effective date; no reinvestment. Official consideration: $31.01666668 per share."
+  }
+]

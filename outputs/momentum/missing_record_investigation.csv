@@ -1,0 +1,48 @@
+year,ticker,issue,ranking_start_required,ranking_end_required,mode,mapped_ticker,status,note,source
+2021,AVB,Missing ranking-year final close,2019-12-31,2020-12-31,full,AVB,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2021,CARR,Missing prior December close / incomplete calendar-year history,2019-12-31,2020-12-31,full,CARR,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2021,COG,No historical price series,2019-12-31,2020-12-31,full,CTRA,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,tiingo
+2021,DISCA,No historical price series,2019-12-31,2020-12-31,full,DISCA,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2021,EQR,No historical price series,2019-12-31,2020-12-31,full,EQR,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2021,FBHS,No historical price series,2019-12-31,2020-12-31,full,FBIN,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,yahoo
+2021,FRC,No historical price series,2019-12-31,2020-12-31,full,FRC,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2021,HFC,No historical price series,2019-12-31,2020-12-31,full,DINO,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,yahoo
+2021,INFO,Missing ranking-year final close,2019-12-31,2020-12-31,full,INFO-202203,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,kaggle
+2021,LB,Missing ranking-year final close,2019-12-31,2020-12-31,full,BBWI,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,yahoo
+2021,OTIS,Missing prior December close / incomplete calendar-year history,2019-12-31,2020-12-31,full,OTIS,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2021,PEAK,No historical price series,2019-12-31,2020-12-31,full,DOC,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,yahoo
+2021,VIAC,No historical price series,2019-12-31,2020-12-31,full,VIAC,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2021,VNT,Missing prior December close / incomplete calendar-year history,2019-12-31,2020-12-31,full,VNT,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2021,WRK,No historical price series,2019-12-31,2020-12-31,full,WRK,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2022,AVB,Missing ranking-year final close,2020-12-31,2021-12-31,full,AVB,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2022,DISCA,No historical price series,2020-12-31,2021-12-31,full,DISCA,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2022,EQR,No historical price series,2020-12-31,2021-12-31,full,EQR,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2022,FBHS,No historical price series,2020-12-31,2021-12-31,full,FBIN,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,yahoo
+2022,FRC,No historical price series,2020-12-31,2021-12-31,full,FRC,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2022,INFO,Missing ranking-year final close,2020-12-31,2021-12-31,full,INFO-202203,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,kaggle
+2022,OGN,Missing prior December close / incomplete calendar-year history,2020-12-31,2021-12-31,full,OGN,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2022,PEAK,No historical price series,2020-12-31,2021-12-31,full,DOC,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,yahoo
+2022,SBNY,Missing ranking-year final close,2020-12-31,2021-12-31,full,SBNY,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2022,VIAC,No historical price series,2020-12-31,2021-12-31,full,VIAC,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2022,WRK,No historical price series,2020-12-31,2021-12-31,full,WRK,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2023,AVB,Missing ranking-year final close,2021-12-31,2022-12-30,full,AVB,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2023,CEG,Missing prior December close / incomplete calendar-year history,2021-12-31,2022-12-30,full,CEG,Unresolved issuer identity: CEG-201203,Dated archive series; no guessed return,
+2023,EQR,No historical price series,2021-12-31,2022-12-30,full,EQR,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2023,FRC,No historical price series,2021-12-31,2022-12-30,full,FRC,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2023,PEAK,No historical price series,2021-12-31,2022-12-30,full,DOC,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,yahoo
+2023,SBNY,Missing ranking-year final close,2021-12-31,2022-12-30,full,SBNY,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2023,WRK,No historical price series,2021-12-31,2022-12-30,full,WRK,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2024,AVB,Missing ranking-year final close,2022-12-30,2023-12-29,full,AVB,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2024,EQR,No historical price series,2022-12-30,2023-12-29,full,EQR,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2024,KVUE,Missing prior December close / incomplete calendar-year history,2022-12-30,2023-12-29,full,KVUE,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2024,PEAK,No historical price series,2022-12-30,2023-12-29,full,DOC,Recovered endpoints,Issuer rename; return chain still subject to corporate-action review,yahoo
+2024,VLTO,Missing prior December close / incomplete calendar-year history,2022-12-30,2023-12-29,full,VLTO,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2024,WRK,No historical price series,2022-12-30,2023-12-29,full,WRK,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2025,AVB,Missing ranking-year final close,2023-12-29,2024-12-31,full,AVB,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2025,EQR,No historical price series,2023-12-29,2024-12-31,full,EQR,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2025,GEV,Missing prior December close / incomplete calendar-year history,2023-12-29,2024-12-31,full,GEV,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2025,SOLV,Missing prior December close / incomplete calendar-year history,2023-12-29,2024-12-31,full,SOLV,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2026,AVB,Missing ranking-year final close,2024-12-31,2025-12-31,full,AVB,Recovered endpoints,Dated archive series; no guessed return,tiingo
+2026,EQR,No historical price series,2024-12-31,2025-12-31,full,EQR,Incomplete full-year / unavailable,Dated archive series; no guessed return,
+2026,Q,Missing prior December close / incomplete calendar-year history,2024-12-31,2025-12-31,full,Q,Unresolved issuer identity: Q-201103,Dated archive series; no guessed return,
+2026,SNDK,Missing prior December close / incomplete calendar-year history,2024-12-31,2025-12-31,full,SNDK,Unresolved issuer identity: SNDK-201605,Dated archive series; no guessed return,

@@ -1,0 +1,9 @@
+strategy,final_value,profit,cumulative_return,CAGR,max_drawdown,Sharpe,annual_volatility,best_year,worst_year,years_beating_SPY,years_beating_QQQ,estimated_after_tax,estimated_tax,status
+"Top 1","2595575.776583442","2585575.776583442","258.5575776583442","0.38754508600824655","-0.8244567288176444","0.9015474972530177","0.5079344715078097","2024","2011","12","12","459690.70594924444","129055.62804592555","Conditional available-universe result"
+"Top 3","","","","","","","","","","","","","","2012 EP-201205: 150 missing daily valuations or execution prices; no forward fill"
+"Top 5","","","","","","","","","","","","","","2012 EP-201205: 150 missing daily valuations or execution prices; no forward fill"
+"Top 10","","","","","","","","","","","","","","2011 Q-201103: 190 missing daily valuations or execution prices; no forward fill"
+"Top 1 (10x Filter)","99210.58773230901","89210.58773230901","8.9210587732309","0.14476774920571156","-0.8244567288176444","0.5404894745293837","0.4003508439641908","2025","2011","8","9","45864.35101199224","11101.1610163522","Conditional available-universe result"
+"Top 3 (10x Filter)","","","","","","","","","","","","","","2012 EP-201205: 150 missing daily valuations or execution prices; no forward fill"
+"SPY","84039.39744808678","74039.39744808678","7.403939744808678","0.1336283749157663","-0.33699813650888555","0.8199145544708565","0.17125943274566913","2019","2022","0","3","38171.89154929561","18247.427523245457","Conditional available-universe result"
+"QQQ","160613.11610913798","150613.11610913798","15.061311610913798","0.17772757447074783","-0.35463583663444365","0.8902315807066243","0.20870859596568525","2023","2022","14","0","57046.17065512124","32844.557168635525","Conditional available-universe result"

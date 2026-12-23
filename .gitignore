@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+__pycache__/
+data/
+outputs/previews/
+*.inspect.ndjson
+
+# Generated offline alias; index.html is the versioned Pages entry point.
+/backtest_report.html
